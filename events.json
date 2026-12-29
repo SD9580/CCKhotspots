@@ -1,14 +1,6 @@
 {
-  "events": [
-    {
-      "title": "THE HDC",
-      "space": "Clarence Driving Range [Food Trucks Only]",
-      "startMs": 1798477200000,
-      "endMs": 1798488000000,
-      "color": "#0C823D"
-    }
-  ],
-  "fetchedAt": "2026-12-28T21:38:09.284034+00:00",
+  "events": [],
+  "fetchedAt": "2026-12-29T12:29:44.821534+00:00",
   "source": "thefoodcorridor.com",
   "listingId": "46758-clarence-creative-kitchen",
   "venuesSeen": [
